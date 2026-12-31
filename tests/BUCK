@@ -1,0 +1,12 @@
+cxx_test(
+    name = "fork",
+    srcs = ["//:source[harness]"],
+    preprocessor_flags = ['-DTEST_NAME="cases/12.t"'],
+    deps = ["//:aio"],
+)
+
+cxx_test(
+    name = "smoke",
+    srcs = ["consumer.cc"],
+    deps = ["//:aio"],
+)
